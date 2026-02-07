@@ -1,0 +1,13 @@
+node_modules
+backend
+.env
+.env.local
+.DS_Store
+*.log
+dist
+.git
+.gitignore
+README.md
+README_BACKEND.md
+test-db.js
+metadata.json
